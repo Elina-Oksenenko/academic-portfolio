@@ -2,8 +2,9 @@
 ![Elina Oksenenko — Academic Portfolio](assets/banner.svg)
 
 <p align="center">
-  <!-- Replace placeholders before publishing. -->
-  Email: elin441144@gmail.com · ORCID: 0009-0006-4646-0215 · CV:
+  <a href="mailto:elin441144@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0006-4646-0215">ORCID</a>
 </p>
 
 ## Academic Background
