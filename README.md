@@ -44,8 +44,7 @@ Technical details and unpublished findings are intentionally withheld pending fu
 <details>
 <summary>Education and academic records</summary>
 
-- [Academic Record]()
+- [Academic Record](https://github.com/Elina-Oksenenko/academic-portfolio/blob/main/Elina_Oksenenko_Academic_Record.pdf)
 - [University Curriculum](https://github.com/Elina-Oksenenko/academic-portfolio/blob/main/RSHU_Physics_Geophysics_Curriculum_English%20(1).pdf)
-- Mathematics Module Summary
-<!-- Replace the last two entries with links once you have the exact filenames. -->
+- [Mathematics Module Summary](https://github.com/Elina-Oksenenko/academic-portfolio/blob/main/RSHU_Physics_Mathematics_Module_Summary%20(1).pdf)
 
