@@ -42,8 +42,8 @@ DOI: Pending assignment.
 **My research focus**: Signal Processing and Computational Experiments
 1. Studied the physics of neutron–gamma pulse shape discrimination and worked with experimental data.
 2. Developed signal processing and feature extraction methods.
-3. 3/Designed computational experiments to study the effects of noise and time shifts on classification reliability.
-4.Analyzed and visualized experimental results.
+3. Designed computational experiments to study the effects of noise and time shifts on classification reliability.
+4. Analyzed and visualized experimental results.
 5. Co-authored and edited the research paper.
 
 **2) Effect of interference between alternative quantum histories on spin-transition probabilities in a two-particle system**
@@ -64,7 +64,7 @@ DOI: Not available.
 **My research focus**: Numerical analysis
 1. Ran simulations across different noise levels and compared the resulting interference contrast.
 2. Analysed how the optimal detuning and exchange times changed with dephasing and relaxation.
-3. 3/Cross-checked the QuTiP and SciPy results and prepared the figures and tables.
+3. Cross-checked the QuTiP and SciPy results and prepared the figures and tables.
    
 ## Independent Research
 
