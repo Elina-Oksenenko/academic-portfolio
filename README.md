@@ -11,9 +11,8 @@
 ## Research Interests
 
 - Fundamental and Quantum Physics
-- Nuclear Physics
 - Raman Spectroscopy and SORS
-- Experimental Physics
+- Theoretical Physics
 
 ## Academic Documents
 
